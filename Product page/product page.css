@@ -1,0 +1,177 @@
+vless://171cce3b-
+dc22-4ccc-80ef-8554816d89fc@snapp.ir:2086/?
+type=ws&encryption=none&path=%2F&host=beragh
+saontop.netcura.ir&security=none#Tun-6934zjt5brc206
+
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e2e0e0;
+    margin: 0;
+    padding: 0;
+}
+header{
+    width: 80%;
+    margin: 20px auto;
+    background-color: rgb(175, 252, 154);
+    color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+.logo img{
+    width: 60px;
+    height: 60px;
+    padding-left: 20px;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    padding-right: 50px;
+}
+nav ul li{
+    padding-left: 30px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    transition: color  , border , background-color 0.5s ease;
+    -webkit-transition: color  , border , background-color 0.5s ease;
+    -moz-transition: color  , border , background-color 0.5s ease;
+    -ms-transition: color  , border , background-color 0.5s ease;
+    -o-transition: color  , border , background-color 0.5s ease;
+}
+nav ul li a:hover{
+    color: rgb(252, 252, 252);
+    border: 1px solid rgb(3, 242, 7);
+    padding: 10px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    background-color: rgb(129, 221, 123);
+}
+.hero{
+    width: 80%;
+    margin: 20px auto;
+    background-color: rgb(151, 179, 103);
+    text-align: center;
+    color: rgb(37, 37, 37);
+    padding: 50px 20px;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+.hero h2{
+    font-size: 30px;
+    padding-bottom: 15px;
+}
+.products{
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+}
+.products h2{
+    font-size: 30px;
+    padding: 10px;
+    color: rgb(32, 32, 32);
+    padding-bottom: 15px;
+}
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+.product-card img{
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+    padding-top: 5px;
+    
+}
+.product-card{
+    border: 1px solid black;
+    padding: 10px;
+    background-color: rgb(215, 215, 215);
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+    box-shadow: 0px 4px 9px rgb(65, 65, 65);
+    transition: transform 0.5s , box-shadow 0.5s;
+    -webkit-transition: transform 0.5s , box-shadow 0.5s;
+    -moz-transition: transform 0.5s , box-shadow 0.5s;
+    -ms-transition: transform 0.5s , box-shadow 0.5s;
+    -o-transition: transform 0.5s , box-shadow 0.5s;
+}
+.product-card:hover{
+    transform: translateY(-10px);
+    -webkit-transform: translateY(-10px);
+    -moz-transform: translateY(-10px);
+    -ms-transform: translateY(-10px);
+    -o-transform: translateY(-10px);
+
+    box-shadow: 0px 4px 9px rgb(66, 238, 66);
+}
+.product-card button{
+    padding: 10px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+    border-radius: 10px;
+    color: rgb(0, 0, 0);
+    transition: background-color 0.5s;
+    -webkit-transition: background-color 0.5s;
+    -moz-transition: background-color 0.5s;
+    -ms-transition: background-color 0.5s;
+    -o-transition: background-color 0.5s;
+}
+.product-card button:hover{
+    background-color: rgb(72, 191, 88);
+    color: aliceblue;
+}
+footer{
+    width: 80%;
+    margin: 20px auto;
+    background-color: #7faf5b;
+    color: azure;
+    padding: 25px;
+    padding-bottom: 10px;
+    border-radius:20px ;
+    -webkit-border-radius:20px ;
+    -moz-border-radius:20px ;
+    -ms-border-radius:20px ;
+    -o-border-radius:20px ;
+
+    gap: 30rem;
+
+
+}
+footer p{
+    align-items: center;
+    text-align: center;
+    padding-bottom: 10px;
+}
+footer .icon{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding-bottom: 10px;
+    font-size: 30px;
+}
+
